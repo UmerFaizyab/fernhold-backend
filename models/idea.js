@@ -5,8 +5,8 @@ const ideaSchema = new mongoose.Schema({
   category: {
     type: String,
     required: true,
-    // UPDATED: Added your new category to the allowed list!
-    enum: ['Fresh juice', 'Frozen drinks / slush', 'Kitchen inspiration', 'Plant care'] 
+    // ONLY these three categories are allowed now
+    enum: ['Fresh juice', 'Frozen drinks / slush', 'Simple ideas'] 
   },
   description: { type: String, required: true },
   ingredients: { type: [String], default: [] },
